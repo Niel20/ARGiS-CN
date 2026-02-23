@@ -55,7 +55,7 @@ pip install pandas matplotlib
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/pyLong-RngR.git
+git clone https://github.com/Niel20/Long-RngR.git
 cd pyLong-RngR
 pip install pandas matplotlib
 ```
