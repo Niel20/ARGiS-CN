@@ -237,6 +237,8 @@ CN events are classified relative to the sample ploidy:
 - 📧 Email: [divinewilson069@gmail.com]
 - 🐛 Issues: [GitHub Issues](https://github.com/Niel20/D-AV-Plotter/issues)
 
+---
+
 ## License
 
 This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
