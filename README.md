@@ -33,7 +33,6 @@ A Python tool for copy number (CN) event classification, chromosome arm-level st
   - Chromosome arm CN statistics
   - Genome-wide CN view
 - Generates a cohort-level filtered genome CN view across all samples
-- Supports **Sequenza** segment files
 - Two run modes: **single-sample** (CLI arguments) and **batch/metadata** (TSV metadata file)
 
 ---
