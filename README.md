@@ -1,4 +1,4 @@
-# pyLong-RngR
+# Long-RngR
 
 A Python tool for copy number (CN) event classification, chromosome arm-level statistics, and visualization from tumour whole-genome or whole-exome sequencing data. It supports output from **Sequenza** and can process a single sample or a cohort via a metadata file.
 
