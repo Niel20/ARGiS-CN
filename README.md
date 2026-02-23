@@ -196,21 +196,29 @@ Summarises the proportion of each chromosome arm covered by each CN status categ
 
 ### Visualization Plots
 
-All plots are saved as high-resolution PDFs (`dpi=500`) under `<outdir>/<sample_id>/plots/`.
+All plots are saved as high-resolution PDFs (`dpi=400`) under `<outdir>/<sample_id>/plots/`.
 
 #### `<sample_id>__chromosome_view.pdf`
+
+[![Alt text](images/test_chromosome_view.png)](images/test_chromosome_view.png)
 
 A per-chromosome segment plot showing the copy number status of each genomic segment across all chromosomes. Each chromosome is displayed individually with segments coloured by their CN status, making it straightforward to identify both focal and broad CN events within individual chromosomes.
 
 #### `<sample_id>__chromosome_arm_CN_stats.pdf`
 
+[![Alt text](images/test_chromosome_arm_CN_stats.png)](images/test_chromosome_arm_CN_stats.png)
+
 A summary plot showing the percentage of each chromosome arm covered by each CN event category (e.g., gain, loss, neutral, LOH). This gives a high-level overview of arm-level copy number architecture across the whole genome for a single sample, and is particularly useful for identifying whole-arm or large-scale chromosomal events.
 
 #### `<sample_id>__genome_view.pdf`
 
+[![Alt text](images/test_genome_view.png)](images/test_genome_view.png)
+
 A genome-wide plot displaying all segments across chromosomes `chr1–chr22`, `chrX`, and `chrY` in a single panel. Segments are coloured by CN status, providing a panoramic view of the full copy number landscape for the sample. This is the recommended plot for a quick first-pass QC or summary of a sample's CN profile.
 
 #### `filter_CN_status_genome_view.pdf` *(multi-sample only)*
+
+[![Alt text](images/test_filter_CN_status_genome_view.png)](images/test_filter_CN_status_genome_view.png)
 
 A combined cohort-level genome view produced after all samples have been processed. It panels the CN profiles of all samples in the run side-by-side, enabling direct visual comparison of genome-wide CN patterns across the cohort. This makes it easy to identify recurrent CN events shared across samples as well as sample-specific alterations.
 
