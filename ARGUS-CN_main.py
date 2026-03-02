@@ -1,7 +1,7 @@
 import sys
 import argparse
 import pandas as pd
-from utils.core_function import ARGUS-CN
+from utils.core_function import ARGUS_CN
 
 def build_single_sample_df(args) -> pd.DataFrame:
     row ={"sample_id": args.sample_id,
