@@ -1,4 +1,4 @@
-# Long-RngR
+# ARGUS-CN -- Arm-level Recurrent Genomic Unbalance Scanner for Copy Number
 
 A Python tool for copy number (CN) event classification, chromosome arm-level statistics, and visualization from tumour whole-genome or whole-exome sequencing data. It supports output from **Sequenza** and can process a single sample or a cohort via a metadata file.
 
@@ -33,7 +33,7 @@ A Python tool for copy number (CN) event classification, chromosome arm-level st
   - Chromosome arm CN statistics
   - Genome-wide CN view
 - Generates a cohort-level filtered genome CN view across all samples
-- Two run modes: **single-sample** (CLI arguments) and **batch/metadata** (TSV metadata file)
+- Two run modes: **single-sample** (CLI arguments) and **manifest** (TSV metadata file)
 
 ---
 
