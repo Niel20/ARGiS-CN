@@ -235,7 +235,7 @@ CN events are classified relative to the sample ploidy:
 
 ## Contributors
 
-- **divinewilson** ([@divinewilson](https://github.com/divinewilson)) - Key developer and maintainer
+- **divinewilson** [divinewilson069@gmail.com] - Key developer and maintainer
 
 ---
 
