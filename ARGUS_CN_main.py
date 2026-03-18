@@ -70,7 +70,7 @@ def main():
     print (metadata_df)
 
     try:
-        Long_RngR(metadata_df=metadata_df,
+        ARGUS_CN(metadata_df=metadata_df,
                   outdir=args.outdir)
     except Exception as e:
         print(f"Error: {e}")
