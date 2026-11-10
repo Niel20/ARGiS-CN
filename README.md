@@ -26,7 +26,7 @@ A Python tool for copy number (CN) event classification, chromosome arm-level st
 
 ## Features
 
-- Classifies copy number events (gain, loss, LOH, neutral, etc.) per segment for autosomal chromosomes and chrX (sex-aware)
+- Classifies copy number events (gain, loss, neutral, etc.) per segment for autosomal chromosomes and chrX (sex-aware)
 - Computes chromosome arm-level CN percentages
 - Generates per-sample plots:
   - Chromosome-level CN view
