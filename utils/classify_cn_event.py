@@ -40,7 +40,7 @@ def classify_cn_event_autosomal(CNt, A, B, ploidy):
     else:
         return 'hyperamplification'
 
-    return "unknown"
+    return "un-known"
 
 
 def classify_cn_event_chrX(CNt, A, B, ploidy):
@@ -73,7 +73,7 @@ def classify_cn_event_chrX(CNt, A, B, ploidy):
     if relative_cn >= 2.5:
         return "hyperamplification"
 
-    return "unknown"
+    return "un-known"
 
 
 def reformat_segment_df(df, purity=1.0, ploidy=2):
