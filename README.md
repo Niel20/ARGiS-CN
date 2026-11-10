@@ -1,4 +1,4 @@
-# ARGUS-CN -- Arm-level Recurrent Genomic Unbalance Scanner for Copy Number
+# ARGiS-CN -- Arm-level Recurrent Genomic Imbalance Scanner for Copy Number
 
 A Python tool for copy number (CN) event classification, chromosome arm-level statistics, and visualization from tumour whole-genome or whole-exome sequencing data. It supports output from **Sequenza** and can process a single sample or a cohort via a metadata file.
 
@@ -184,7 +184,7 @@ Segment-level CN classification table, one row per genomic segment:
 | CNt         | Total copy number                                |
 | A           | Major allele copy number                         |
 | B           | Minor allele copy number                         |
-| CN_status   | Classified CN event (e.g., Gain, Loss, LOH)      |
+| CN_status   | Classified CN event (e.g., Gain, Loss, Neutral)      |
 | Ploidy      | Ploidy value used for classification             |
 
 #### `<sample_id>_ChrArm_CN_percent.tsv`
@@ -207,7 +207,7 @@ A per-chromosome segment plot showing the copy number status of each genomic seg
 
 [![Alt text](images/test_chromosome_arm_CN_stats.png)](images/test_chromosome_arm_CN_stats.png)
 
-A summary plot showing the percentage of each chromosome arm covered by each CN event category (e.g., gain, loss, neutral, LOH). This gives a high-level overview of arm-level copy number architecture across the whole genome for a single sample, and is particularly useful for identifying whole-arm or large-scale chromosomal events.
+A summary plot showing the percentage of each chromosome arm covered by each CN event category (e.g., gain, loss, neutral). This gives a high-level overview of arm-level copy number architecture across the whole genome for a single sample, and is particularly useful for identifying whole-arm or large-scale chromosomal events.
 
 #### `<sample_id>__genome_view.pdf`
 
