@@ -10,7 +10,7 @@ from utils.classify_cn_event import classify_cn_event_autosomal, classify_cn_eve
 
 
 # def Long_RngR(sample_name, segement_file, ploidy_value, sex, outdir):
-def ARGUS_CN(metadata_df, outdir):
+def ARGiS_CN(metadata_df, outdir):
         
         dfs_segement_multi = []
         
