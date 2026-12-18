@@ -54,8 +54,8 @@ pip install pandas matplotlib
 ## Installation
 
 ```bash
-git clone https://github.com/Niel20/ARGUS-CN.git
-cd ARGUS-CN
+git clone https://github.com/Niel20/ARGiS-CN.git
+cd ARGiS-CN
 pip install pandas matplotlib
 ```
 
@@ -64,10 +64,10 @@ pip install pandas matplotlib
 ## Repository Structure
 
 ```
-ARGUS-CN/
-├── ARGUS_CN_main.py          # Entry point / CLI
+ARGiS-CN/
+├── ARGiS_CN_main.py          # Entry point / CLI
 └── utils/
-    ├── core_function.py         # Main ARGUS_CN() orchestration function
+    ├── core_function.py         # Main ARGiS_CN() orchestration function
     ├── chr_arm_cn_stats.py      # Chromosome arm CN percentage calculation
     ├── chr_cn_plot.py           # Plotting functions
     └── classify_cn_event.py     # CN event classification logic
@@ -119,7 +119,7 @@ Example metadata file:
 ### Single-Sample Mode
 
 ```bash
-python ARGUS_CN_main.py \
+python ARGiS_CN_main.py \
     --caller sequenza \
     --sample_id <sample_id> \
     --segment_file </path/to/segment_file> \
@@ -131,7 +131,7 @@ python ARGUS_CN_main.py \
 ### Metadata (Multi-Sample) Mode
 
 ```bash
-python ARGUS_CN_main.py \
+python ARGiS_CN_main.py \
     --caller sequenza \
     --metadata <metadata_file.tsv> \
     --outdir <output_directory>
@@ -242,7 +242,7 @@ CN events are classified relative to the sample ploidy:
 ## Support
 
 - 📧 Email: [divinewilson069@gmail.com]
-- 🐛 Issues: [GitHub Issues](https://github.com/Niel20/ARGUS-CN/issues)
+- 🐛 Issues: [GitHub Issues](https://github.com/Niel20/ARGiS-CN/issues)
 
 ---
 
