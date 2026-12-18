@@ -1,7 +1,7 @@
 import sys
 import argparse
 import pandas as pd
-from utils.core_function import ARGUS_CN
+from utils.core_function import ARGiS_CN
 
 def build_single_sample_df(args) -> pd.DataFrame:
     row ={"sample_id": args.sample_id,
@@ -70,7 +70,7 @@ def main():
     print (metadata_df)
 
     try:
-        ARGUS_CN(metadata_df=metadata_df,
+        ARGiS_CN(metadata_df=metadata_df,
                   outdir=args.outdir)
     except Exception as e:
         print(f"Error: {e}")
